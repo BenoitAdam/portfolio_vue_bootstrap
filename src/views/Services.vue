@@ -31,51 +31,62 @@
 
         <section class="service-card reveal delay-2">
           <div class="service-head">
-            <span class="service-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+            <span class="service-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
             <div>
-              <h3>Développement & intégration</h3>
-              <p>Des fonctionnalités fiables, sécurisées et mesurables.</p>
+              <h3>Développement</h3>
+              <p>Des fonctionnalités fiables, sécurisées et utiles au quotidien.</p>
             </div>
           </div>
+          <ul class="check-list">
+            <li><strong>Développement sur mesure</strong> : Conception de sites web, d'applications web et de CRM codés sur mesure.</li>
+            <li><strong>Paiement par carte bleue</strong> : intégration de solutions de paiement sécurisées, conformes aux normes de l'industrie.</li>
+            <li><strong>Google reCAPTCHA</strong> : protection des formulaires contre les bots et le spam, sans dégrader l'expérience utilisateur.</li>
+          </ul>
+        </section>
 
-          <div class="training-grid mt-4">
-            <div class="training-group">
-              <h4><i class="fa-solid fa-credit-card" aria-hidden="true"></i> Paiement par carte bleue</h4>
-              <ul class="check-list">
-                <li><strong>Intégration</strong> : solutions de paiement sécurisées pour votre site.</li>
-                <li><strong>Sécurité</strong> : transactions conformes aux normes de l'industrie.</li>
-              </ul>
-            </div>
-            <div class="training-group">
-              <h4><i class="fa-solid fa-robot" aria-hidden="true"></i> Google reCAPTCHA</h4>
-              <ul class="check-list">
-                <li><strong>Protection contre les bots</strong> : formulaires à l'abri des spams.</li>
-                <li><strong>Expérience utilisateur</strong> : fluidité et sécurité réunies.</li>
-              </ul>
-            </div>
-            <div class="training-group">
-              <h4><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Google Search Console</h4>
-              <ul class="check-list">
-                <li><strong>Optimisation SEO</strong> : analyse des performances et du référencement.</li>
-                <li><strong>Suivi & analyse</strong> : erreurs d'exploration et mots-clés suivis.</li>
-              </ul>
-            </div>
-            <div class="training-group">
-              <h4><i class="fa-solid fa-shop" aria-hidden="true"></i> PrestaShop 9 & migration</h4>
-              <ul class="check-list">
-                <li><strong>E-commerce</strong> : création et personnalisation de boutiques en ligne.</li>
-                <li><strong>Migration PrestaShop</strong> : mise à jour et transfert de votre site.</li>
-              </ul>
-            </div>
-            <div class="training-group">
-              <h4><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Front-end & versioning</h4>
-              <ul class="check-list">
-                <li><strong>VueJS / Bootstrap</strong> : interfaces modernes et responsives.</li>
-                <li><strong>jQuery / Ajax</strong> : interactions et échanges asynchrones.</li>
-                <li><strong>Git</strong> : suivi des versions et travail collaboratif.</li>
-              </ul>
+        <section class="service-card reveal delay-3">
+          <div class="service-head">
+            <span class="service-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+            <div>
+              <h3>CMS</h3>
+              <p>Des sites faciles à administrer, adaptés à votre activité.</p>
             </div>
           </div>
+          <ul class="check-list">
+            <li><strong>WordPress</strong> : création, personnalisation et gestion de sites vitrines ou éditoriaux.</li>
+            <li><strong>PrestaShop</strong> : mise en place et personnalisation de boutiques en ligne, avec migration si besoin.</li>
+            <li><strong>Drupal</strong> : développement et évolution de sites robustes et structurés.</li>
+          </ul>
+        </section>
+
+        <section class="service-card reveal delay-4">
+          <div class="service-head">
+            <span class="service-icon"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></span>
+            <div>
+              <h3>Référencement Google (SEO)</h3>
+              <p>Améliorer la visibilité de votre site et suivre ses performances.</p>
+            </div>
+          </div>
+          <ul class="check-list">
+            <li><strong>Google Search Console</strong> : suivi de l'indexation, analyse des performances et correction des erreurs d'exploration.</li>
+            <li><strong>Intégration CMS</strong> : bonnes pratiques SEO intégrées directement dans WordPress, PrestaShop ou Drupal.</li>
+            <li><strong>Amélioration avec l'IA</strong> : aide à l'analyse, optimisation des contenus et gain de temps sur les tâches SEO.</li>
+          </ul>
+        </section>
+
+        <section class="service-card reveal delay-5">
+          <div class="service-head">
+            <span class="service-icon"><i class="fa-brands fa-git-alt" aria-hidden="true"></i></span>
+            <div>
+              <h3>Front-end</h3>
+              <p>Des interfaces modernes, claires et responsives.</p>
+            </div>
+          </div>
+          <ul class="check-list">
+            <li><strong>VueJS / Bootstrap</strong> : interfaces modernes et responsives.</li>
+            <li><strong>jQuery / Ajax</strong> : interactions et échanges asynchrones.</li>
+            <li><strong>Git</strong> : suivi des versions et travail collaboratif.</li>
+          </ul>
         </section>
       </div>
 
@@ -140,10 +151,6 @@
               <li><strong>HTML / CSS / JavaScript</strong> : les bases du front-end, avec des projets pratiques.</li>
               <li><strong>Bootstrap / VueJS</strong> : construire des interfaces modernes et responsives.</li>
               <li><strong>jQuery / Ajax</strong> : ajouter des interactions riches côté navigateur.</li>
-              <li><strong>PHP / SQL</strong> : le back-end et MySQL via PHPMyAdmin.</li>
-              <li><strong>Git</strong> : versionner et collaborer sur vos projets.</li>
-              <li><strong>Python</strong> : les fondamentaux de la programmation et ses applications.</li>
-              <li><strong>WordPress</strong> : créer, personnaliser et gérer un site web.</li>
             </ul>
           </div>
           <div class="training-group">
@@ -151,6 +158,7 @@
             <ul class="check-list">
               <li><strong>SEO</strong> : optimiser votre site et améliorer votre visibilité en ligne.</li>
               <li><strong>UI / UX</strong> : concevoir des interfaces intuitives et agréables.</li>
+              <li><strong>Git</strong> : versionner et collaborer sur vos projets.</li>
             </ul>
           </div>
           <div class="training-group">
