@@ -46,20 +46,38 @@
 
         <section class="service-card reveal delay-3">
           <div class="service-head">
-            <span class="service-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+            <span class="service-icon"><i class="fa-brands fa-wordpress" aria-hidden="true"></i></span>
             <div>
-              <h3>CMS</h3>
-              <p>Des sites faciles à administrer, adaptés à votre activité.</p>
+              <h3>WordPress</h3>
+              <p>Des sites sur mesure, fiables et faciles à faire évoluer.</p>
             </div>
           </div>
           <ul class="check-list">
-            <li><strong>WordPress</strong> : création, personnalisation et gestion de sites vitrines ou éditoriaux.</li>
-            <li><strong>PrestaShop</strong> : mise en place et personnalisation de boutiques en ligne, avec migration si besoin.</li>
-            <li><strong>Drupal</strong> : développement et évolution de sites robustes et structurés.</li>
+            <li><strong>Création de sites</strong> : sites vitrines et éditoriaux adaptés à vos objectifs.</li>
+            <li><strong>Thèmes sur mesure</strong> : conception et développement de thèmes personnalisés.</li>
+            <li><strong>Plugins sur mesure</strong> : développement de fonctionnalités spécifiques à vos besoins.</li>
+            <li><strong>Dépannage & maintenance</strong> : diagnostic et résolution rapide des bugs, erreurs ou pannes.</li>
+            <li><strong>Prise en main</strong> : accompagnement pour administrer votre site en toute autonomie.</li>
           </ul>
         </section>
 
         <section class="service-card reveal delay-4">
+          <div class="service-head">
+            <span class="service-icon"><i class="fa-solid fa-shop" aria-hidden="true"></i></span>
+            <div>
+              <h3>PrestaShop</h3>
+              <p>Une boutique en ligne performante, adaptée à votre activité.</p>
+            </div>
+          </div>
+          <ul class="check-list">
+            <li><strong>Installation</strong> : mise en place complète de votre boutique PrestaShop.</li>
+            <li><strong>Migration de site</strong> : transfert et évolution d'une boutique existante en toute sécurité.</li>
+            <li><strong>Thèmes avec Creative Elements</strong> : construction de thèmes sur mesure avec Creative Elements.</li>
+            <li><strong>Plugins sur mesure</strong> : développement de modules adaptés à vos besoins spécifiques.</li>
+          </ul>
+        </section>
+
+        <section class="service-card reveal delay-5">
           <div class="service-head">
             <span class="service-icon"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></span>
             <div>
@@ -69,12 +87,12 @@
           </div>
           <ul class="check-list">
             <li><strong>Google Search Console</strong> : suivi de l'indexation, analyse des performances et correction des erreurs d'exploration.</li>
-            <li><strong>Intégration CMS</strong> : bonnes pratiques SEO intégrées directement dans WordPress, PrestaShop ou Drupal.</li>
+            <li><strong>Intégration CMS</strong> : bonnes pratiques SEO intégrées directement dans WordPress ou PrestaShop.</li>
             <li><strong>Amélioration avec l'IA</strong> : aide à l'analyse, optimisation des contenus et gain de temps sur les tâches SEO.</li>
           </ul>
         </section>
 
-        <section class="service-card reveal delay-5">
+        <section class="service-card reveal delay-6">
           <div class="service-head">
             <span class="service-icon"><i class="fa-brands fa-git-alt" aria-hidden="true"></i></span>
             <div>
@@ -195,6 +213,22 @@
               <li><strong>Programmation Python</strong> : les bases et leurs applications concrètes.</li>
               <li><strong>Django</strong> : développer des applications web structurées.</li>
               <li><strong>Projets pratiques</strong> : mettre vos compétences en œuvre immédiatement.</li>
+            </ul>
+          </div>
+          <div class="training-group">
+            <h4><i class="fa-brands fa-github" aria-hidden="true"></i> Formation Git / GitHub</h4>
+            <ul class="check-list">
+              <li><strong>Git</strong> : maîtriser le versioning, les branches et la gestion de l'historique.</li>
+              <li><strong>GitHub</strong> : gérer vos dépôts, collaborer en équipe et suivre les projets.</li>
+            </ul>
+          </div>
+          <div class="training-group">
+            <h4><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Formation IA & automatisation</h4>
+            <ul class="check-list">
+              <li><strong>Claude Code</strong> : utiliser l'IA comme assistant de développement au quotidien.</li>
+              <li><strong>OpenCode</strong> : prendre en main un agent de code open source pour vos projets.</li>
+              <li><strong>IA en local</strong> : installer et utiliser des modèles en local pour plus de confidentialité.</li>
+              <li><strong>n8n</strong> : créer des automatisations et connecter vos outils simplement.</li>
             </ul>
           </div>
         </div>
