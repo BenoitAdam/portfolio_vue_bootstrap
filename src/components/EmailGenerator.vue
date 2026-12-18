@@ -1,33 +1,13 @@
 <template>
-    <div>
-      <p id="email"></p>
-    </div>
-  </template>
-  
-  <script>
-  export default {
-    name: 'EmailGenerator',
-    mounted() {
-      this.generateEmail();
-    },
-    methods: {
-      generateEmail() {
-        // Parties de l'adresse e-mail
-        var user = "adam050986";
-        var domain = "yahoo";
-        var tld = "fr";
-  
-        // Assembler l'adresse e-mail
-        var email = user + "@" + domain + "." + tld;
-  
-        // Insérer l'adresse e-mail dans l'élément HTML
-        document.getElementById("email").innerText = email;
-      }
-    }
-  }
-  </script>
-  
-  <style scoped>
-  /* Ajoutez vos styles ici si nécessaire */
-  </style>
-  
+  <a class="contact-email" :href="`mailto:${email}`">
+    <i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i>{{ email }}
+  </a>
+</template>
+
+<script setup>
+const user = 'adam050986'
+const domain = 'yahoo'
+const tld = 'fr'
+
+const email = `${user}@${domain}.${tld}`
+</script>

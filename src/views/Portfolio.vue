@@ -1,199 +1,214 @@
 <template>
   <div>
-    <h1 class="mb-5">Mon Portfolio</h1>
+    <header class="page-head shell reveal">
+      <span class="page-kicker">Portfolio</span>
+      <h1 class="page-title">Mes <span class="gradient-text">réalisations</span></h1>
+      <p class="page-lead">
+        Sites web, outils de développement et créations techniques : voici un aperçu des projets
+        que j'ai menés, seuls ou pour des clients.
+      </p>
+    </header>
 
-    <h2 class="mb-4">Sites Web</h2>
-    <div class="row">
-
-      <!-- Allonavette (WP/Gutenberg)-->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/allonavette.jpg" class="card-img-top" alt="Site Web">
-          <div class="card-body">
-            <h5 class="card-title">Allonavette</h5>
-            <p class="card-text">Service de navette et de VTC </p>
-            <a href="https://www.allonavette.fr/" class="btn btn-primary" target="_blank">Voir le site</a>
+    <div class="shell">
+      <section
+        v-for="(category, index) in categories"
+        :key="category.title"
+        class="work-section"
+      >
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">{{ category.kicker }}</span>
+            <h2 class="mt-2 mb-0">{{ category.title }}</h2>
           </div>
+          <span class="section-index">
+            {{ String(index + 1).padStart(2, '0') }} / {{ String(categories.length).padStart(2, '0') }}
+          </span>
         </div>
-      </div>
 
-      <!-- Conceptys (WP/Elementor)-->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/conceptys.jpg" class="card-img-top" alt="Site Web">
-          <div class="card-body">
-            <h5 class="card-title">Conceptys</h5>
-            <p class="card-text">Solutions médicales pour les séniors</p>
-            <a href="https://conceptys-france.com/" class="btn btn-primary" target="_blank">Voir le site</a>
-          </div>
+        <div class="work-grid">
+          <article
+            v-for="(project, i) in category.projects"
+            :key="project.title"
+            class="work-card reveal"
+            :class="`delay-${(i % 3) + 1}`"
+          >
+            <div class="work-media">
+              <span class="work-chip">{{ project.tag }}</span>
+              <img :src="project.image" :alt="project.alt" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3>{{ project.title }}</h3>
+              <p>{{ project.description }}</p>
+              <a
+                v-if="project.link"
+                :href="project.link"
+                class="work-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{ project.cta || 'Voir le projet' }}
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+              <span v-else class="work-note">
+                <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Projet personnel
+              </span>
+            </div>
+          </article>
         </div>
-      </div>
+      </section>
 
-      <!-- Kazuo (WP/WP bakery)-->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/kazuo.jpg" class="card-img-top" alt="Site Web">
-          <div class="card-body">
-            <h5 class="card-title">Kazuo</h5>
-            <p class="card-text">Mobilier design contemporain</p>
-            <a href="https://kazuo.fr//" class="btn btn-primary" target="_blank">Voir le site</a>
-          </div>
+      <div class="cta-band reveal">
+        <div>
+          <h2>Vous avez un projet similaire ?</h2>
+          <p>Je serais ravi de discuter de votre idée et de la concrétiser avec vous.</p>
         </div>
-      </div>
-
-      <!-- Enter Law (Wordpress)-->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/enter-law.png" class="card-img-top" alt="Site Web">
-          <div class="card-body">
-            <h5 class="card-title">Enter Law</h5>
-            <p class="card-text">Droit & Juridique</p>
-            <a href="https://enter-law.com/" class="btn btn-primary" target="_blank">Voir le site</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- AIRFITEC-->
-       <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/airfitec.png" class="card-img-top" alt="Site Web">
-          <div class="card-body">
-            <h5 class="card-title">AIRFITEC</h5>
-            <p class="card-text">Travaux & Energie Renouvelable</p>
-            <a href="https://airfitec.fr/" class="btn btn-primary" target="_blank">Voir le site</a>
-          </div>
-        </div>
-      </div>
-
-
-    </div>
-
-    <h2 class="mb-4 mt-5">Développement d'émulateur</h2>
-
-    <div class="row">
-      <!-- NULLDC4WII -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/nulldc4wii.png" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">NullDC4Wii</h5>
-            <p class="card-text">Emulateur Sega Dreamcast pour la Nintendo Wii</p>
-            <a href="https://github.com/BenoitAdam/nullDC4Wii" class="btn btn-primary" target="_blank">Voir le site</a>
-          </div>
-        </div>
+        <router-link to="/contact" class="btn-solid">
+          Me contacter <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </router-link>
       </div>
     </div>
-
-    <h2 class="mb-4 mt-5">Plateformes de Développement</h2>
-
-    <div class="row">
-      <!-- Github -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/github.png" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">Github</h5>
-            <p class="card-text">Mon profil GitHub et différents projets</p>
-            <a href="https://github.com/BenoitAdam" class="btn btn-primary" target="_blank">Voir le site</a>
-          </div>
-        </div>
-      </div>
-
-
-      <!-- Codepen -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/codepen.png" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">CodePen</h5>
-            <p class="card-text">Mon profil CodePen</p>
-            <a href="https://codepen.io/adam0509" class="btn btn-primary" target="_blank">Voir le site</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    
-
-    <h2 class="mb-4 mt-5">Conception de Maps en 3D (GoldSource, Source Engine, Unity)</h2>
-
-    <div class="row">
-
-      <!-- Akihabra -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/wipeout.jpg" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">Course Ballistic NG (Unity)</h5>
-            <p class="card-text">Course tracée dans le jeu puis ajout d'assets sur Unity</p>
-          </div>
-        </div>
-      </div>
-
-
-      <!-- Skyfall -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/skyfall.jpg" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">Skyfall Island (Goldeneye Source)</h5>
-            <p class="card-text">Inspiré du film James Bond "Skyfall" et de l'ile abandonnée Ha-Shima</p>
-          </div>
-        </div>
-      </div>
-
-
-      <!-- Chicago -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/chicago.jpg" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">Chicago (inspiré par Perfect Dark)</h5>
-            <p class="card-text">Carte multijoueur pour le mod Goldeneye Source</p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Mangashop -->
-
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/mangashop.jpg" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">Mangashop (Counter-strike:Global Offensive)</h5>
-            <p class="card-text">Carte multijoueur avec multiples systèmes d'entitées</p>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Usinetech -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/usinetech.jpg" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">Usine Tech (Half Life 1 - Gold Source Engine)</h5>
-            <p class="card-text">Gagnante du concours organisé par le "Site Du Zéro" (OpenClassroom)</p>
-          </div>
-        </div>
-
-      </div>
-
-
-
-      <!-- Hera -->
-      <div class="col-md-6 mb-4">
-        <div class="card">
-          <img src="/nancy_veil.jpg" class="card-img-top" alt="Map 3D">
-          <div class="card-body">
-            <h5 class="card-title">Niveau dans l'espace</h5>
-            <p class="card-text">Moteur propriétaire "Spark" dévelopé par Unknown World (Subnautica)</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
   </div>
 </template>
+
+<script setup>
+const categories = [
+  {
+    title: 'Sites Web',
+    kicker: 'Création & intégration',
+    projects: [
+      {
+        title: 'Allonavette',
+        description: 'Service de navette et de VTC.',
+        image: '/allonavette.jpg',
+        alt: "Capture d'écran du site Allonavette",
+        tag: 'WordPress',
+        link: 'https://www.allonavette.fr/',
+        cta: 'Voir le site'
+      },
+      {
+        title: 'Conceptys',
+        description: 'Solutions médicales pour les séniors.',
+        image: '/conceptys.jpg',
+        alt: "Capture d'écran du site Conceptys",
+        tag: 'WordPress',
+        link: 'https://conceptys-france.com/',
+        cta: 'Voir le site'
+      },
+      {
+        title: 'Kazuo',
+        description: 'Mobilier design contemporain.',
+        image: '/kazuo.jpg',
+        alt: "Capture d'écran du site Kazuo",
+        tag: 'WordPress',
+        link: 'https://kazuo.fr/',
+        cta: 'Voir le site'
+      },
+      {
+        title: 'Enter Law',
+        description: 'Droit & juridique.',
+        image: '/enter-law.png',
+        alt: "Capture d'écran du site Enter Law",
+        tag: 'WordPress',
+        link: 'https://enter-law.com/',
+        cta: 'Voir le site'
+      },
+      {
+        title: 'AIRFITEC',
+        description: 'Travaux & énergies renouvelables.',
+        image: '/airfitec.png',
+        alt: "Capture d'écran du site AIRFITEC",
+        tag: 'WordPress',
+        link: 'https://airfitec.fr/',
+        cta: 'Voir le site'
+      }
+    ]
+  },
+  {
+    title: "Développement d'émulateur",
+    kicker: 'Génie logiciel',
+    projects: [
+      {
+        title: 'NullDC4Wii',
+        description: 'Émulateur Sega Dreamcast porté sur Nintendo Wii.',
+        image: '/nulldc4wii.png',
+        alt: "Capture d'écran de l'émulateur NullDC4Wii",
+        tag: 'C++ · Wii',
+        link: 'https://github.com/BenoitAdam/nullDC4Wii',
+        cta: 'Voir le code'
+      }
+    ]
+  },
+  {
+    title: 'Plateformes de développement',
+    kicker: 'Open source & partage',
+    projects: [
+      {
+        title: 'GitHub',
+        description: 'Mon profil et les différents projets que j\'y publie.',
+        image: '/github.png',
+        alt: "Capture d'écran du profil GitHub",
+        tag: 'Git · Open source',
+        link: 'https://github.com/BenoitAdam',
+        cta: 'Voir le profil'
+      },
+      {
+        title: 'CodePen',
+        description: 'Mes expérimentations front-end.',
+        image: '/codepen.png',
+        alt: "Capture d'écran du profil CodePen",
+        tag: 'HTML · CSS · JS',
+        link: 'https://codepen.io/adam0509',
+        cta: 'Voir le profil'
+      }
+    ]
+  },
+  {
+    title: 'Conception de maps 3D',
+    kicker: 'GoldSource · Source Engine · Unity',
+    projects: [
+      {
+        title: 'Course Ballistic NG',
+        description: "Course tracée dans le jeu puis ajout d'assets sur Unity.",
+        image: '/wipeout.jpg',
+        alt: 'Capture d’une course dans Ballistic NG',
+        tag: 'Unity'
+      },
+      {
+        title: 'Skyfall Island',
+        description: 'Inspiré du film James Bond « Skyfall » et de l’île abandonnée Ha-Shima.',
+        image: '/skyfall.jpg',
+        alt: "Capture de la map Skyfall Island",
+        tag: 'Goldeneye Source'
+      },
+      {
+        title: 'Chicago',
+        description: 'Carte multijoueur pour le mod Goldeneye Source.',
+        image: '/chicago.jpg',
+        alt: 'Capture de la map Chicago',
+        tag: 'Goldeneye Source'
+      },
+      {
+        title: 'Mangashop',
+        description: 'Carte multijoueur avec multiples systèmes d’entités.',
+        image: '/mangashop.jpg',
+        alt: 'Capture de la map Mangashop',
+        tag: 'Counter-Strike:GO'
+      },
+      {
+        title: 'Usine Tech',
+        description: 'Gagnante du concours organisé par le Site Du Zéro (OpenClassrooms).',
+        image: '/usinetech.jpg',
+        alt: 'Capture de la map Usine Tech',
+        tag: 'Half-Life · GoldSource'
+      },
+      {
+        title: "Niveau dans l'espace",
+        description: 'Moteur propriétaire « Spark » développé par Unknown Worlds (Subnautica).',
+        image: '/nancy_veil.jpg',
+        alt: "Capture d'un niveau spatial",
+        tag: 'Moteur Spark'
+      }
+    ]
+  }
+]
+</script>
