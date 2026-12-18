@@ -20,9 +20,15 @@
           Mon parcours m'a conduit du développement de jeux et d'émulateurs à la création de sites
           web pour des entreprises variées.
         </p>
+        <p>
+          Ma stack couvre aujourd'hui PHP 7/8, WordPress, PrestaShop 9, VueJS, Drupal, Python/Django,
+          MySQL et Git. J'intègre également l'IA et les automatisations (Claude Code, LM Studio,
+          Make/n8n) dans mes projets comme dans ma formation continue.
+        </p>
         <ul class="footer-links mt-4 mb-4">
           <li><i class="fa-solid fa-code me-2" style="color: var(--accent-2)"></i> Développement web</li>
           <li><i class="fa-solid fa-server me-2" style="color: var(--accent-2)"></i> Administration & hébergement</li>
+          <li><i class="fa-solid fa-wand-magic-sparkles me-2" style="color: var(--accent-2)"></i> IA & automatisations</li>
           <li><i class="fa-solid fa-graduation-cap me-2" style="color: var(--accent-2)"></i> Formation & enseignement</li>
         </ul>
         <a href="/cv-benoit-sakote.pdf" class="btn-solid" download>

@@ -5,8 +5,9 @@
         <span class="eyebrow"><span class="eyebrow-dot"></span> Développeur web & formateur</span>
         <h1>Benoît <span class="gradient-text">SAKOTE</span></h1>
         <p class="hero-lead">
-          Je conçois, développe et administre des sites web sur mesure — de l'idée initiale
-          jusqu'à la mise en ligne et au-delà.
+          Je conçois, développe et administre des sites web sur mesure — PHP/SQL, WordPress,
+          PrestaShop 9, VueJS et automatisations IA — de l'idée initiale jusqu'à la mise en ligne
+          et au-delà.
         </p>
         <p class="hero-sub">
           Basé à Ivry-sur-Seine, j'accompagne entreprises et particuliers dans leurs projets
@@ -19,7 +20,7 @@
           <router-link to="/contact" class="btn-outline">Me contacter</router-link>
         </div>
         <div class="hero-stats">
-          <div><strong>10+</strong><span>Technologies maîtrisées</span></div>
+          <div><strong>25+</strong><span>Technologies maîtrisées</span></div>
           <div><strong>100%</strong><span>Accompagnement sur mesure</span></div>
         </div>
       </div>
@@ -48,7 +49,7 @@
       <router-link to="/services" class="feature-card reveal delay-1">
         <span class="feature-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
         <h3>Développement web</h3>
-        <p>Création et intégration de sites performants, responsive et adaptés à vos objectifs.</p>
+        <p>Sites performants et responsive en PHP/SQL, WordPress, PrestaShop 9 et VueJS, adaptés à vos objectifs.</p>
         <span class="feature-more">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
       </router-link>
 
@@ -62,7 +63,14 @@
       <router-link to="/services" class="feature-card reveal delay-3">
         <span class="feature-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
         <h3>Formation & enseignement</h3>
-        <p>Apprenez le web à votre rythme : HTML, CSS, JavaScript, PHP, SQL, Python, WordPress.</p>
+        <p>Apprenez le web à votre rythme : HTML, CSS, JavaScript, PHP, SQL, Python/Django, WordPress et Git.</p>
+        <span class="feature-more">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+      </router-link>
+
+      <router-link to="/services" class="feature-card reveal delay-4">
+        <span class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+        <h3>IA & automatisations</h3>
+        <p>Claude Code, LM Studio, Make et n8n pour automatiser vos tâches et accélérer vos projets.</p>
         <span class="feature-more">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
       </router-link>
     </div>

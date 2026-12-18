@@ -61,8 +61,10 @@
         <p>J'accompagne les particuliers et les entreprises sur différents besoins :</p>
         <ul>
           <li><i class="fa-solid fa-check" aria-hidden="true"></i> Création ou refonte de site web</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Migration et e-commerce PrestaShop 9</li>
           <li><i class="fa-solid fa-check" aria-hidden="true"></i> Administration & hébergement</li>
           <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sécurité, SSL et performances</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> IA & automatisations (Claude Code, LM Studio, Make/n8n)</li>
           <li><i class="fa-solid fa-check" aria-hidden="true"></i> Formations web personnalisées</li>
         </ul>
         <router-link to="/services" class="btn-outline btn-sm mt-4">Découvrir les services</router-link>

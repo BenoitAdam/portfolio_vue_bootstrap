@@ -4,8 +4,9 @@
       <span class="page-kicker">Services</span>
       <h1 class="page-title">Services & <span class="gradient-text">prestations</span></h1>
       <p class="page-lead">
-        De la création de votre site à sa maintenance, en passant par la formation de vos équipes :
-        découvrez les prestations que je propose.
+        Du développement PHP/SQL, WordPress et PrestaShop 9 aux automatisations IA (Claude Code, LM
+        Studio, Make/n8n), en passant par l'hébergement et la formation de vos équipes : découvrez
+        les prestations que je propose.
       </p>
     </header>
 
@@ -59,6 +60,21 @@
                 <li><strong>Suivi & analyse</strong> : erreurs d'exploration et mots-clés suivis.</li>
               </ul>
             </div>
+            <div class="training-group">
+              <h4><i class="fa-solid fa-shop" aria-hidden="true"></i> PrestaShop 9 & migration</h4>
+              <ul class="check-list">
+                <li><strong>E-commerce</strong> : création et personnalisation de boutiques en ligne.</li>
+                <li><strong>Migration PrestaShop</strong> : mise à jour et transfert de votre site.</li>
+              </ul>
+            </div>
+            <div class="training-group">
+              <h4><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Front-end & versioning</h4>
+              <ul class="check-list">
+                <li><strong>VueJS / Bootstrap</strong> : interfaces modernes et responsives.</li>
+                <li><strong>jQuery / Ajax</strong> : interactions et échanges asynchrones.</li>
+                <li><strong>Git</strong> : suivi des versions et travail collaboratif.</li>
+              </ul>
+            </div>
           </div>
         </section>
       </div>
@@ -76,6 +92,40 @@
 
       <section class="service-card service-card--full reveal">
         <div class="service-head">
+          <span class="service-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+          <div>
+            <h3>IA & automatisations</h3>
+            <p>Des outils intelligents pour gagner du temps sans sacrifier la qualité.</p>
+          </div>
+        </div>
+
+        <div class="training-grid">
+          <div class="training-group">
+            <h4><i class="fa-solid fa-code" aria-hidden="true"></i> Claude Code</h4>
+            <ul class="check-list">
+              <li><strong>Assistant de développement</strong> : génération, revue et refactorisation de code.</li>
+              <li><strong>Itérations rapides</strong> : faire évoluer un projet plus sereinement.</li>
+            </ul>
+          </div>
+          <div class="training-group">
+            <h4><i class="fa-solid fa-microchip" aria-hidden="true"></i> LM Studio</h4>
+            <ul class="check-list">
+              <li><strong>Modèles locaux</strong> : expérimenter l'IA en toute confidentialité.</li>
+              <li><strong>Cas d'usage</strong> : tester des solutions adaptées à votre activité.</li>
+            </ul>
+          </div>
+          <div class="training-group">
+            <h4><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Make / n8n</h4>
+            <ul class="check-list">
+              <li><strong>Automatisation</strong> : connecter vos outils et supprimer les tâches répétitives.</li>
+              <li><strong>Workflows sur mesure</strong> : des processus simples à maintenir.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-card service-card--full reveal">
+        <div class="service-head">
           <span class="service-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
           <div>
             <h3>Enseignement & formation</h3>
@@ -88,7 +138,10 @@
             <h4><i class="fa-solid fa-code" aria-hidden="true"></i> Développement web</h4>
             <ul class="check-list">
               <li><strong>HTML / CSS / JavaScript</strong> : les bases du front-end, avec des projets pratiques.</li>
-              <li><strong>PHP / SQL</strong> : le développement back-end et la gestion de bases de données.</li>
+              <li><strong>Bootstrap / VueJS</strong> : construire des interfaces modernes et responsives.</li>
+              <li><strong>jQuery / Ajax</strong> : ajouter des interactions riches côté navigateur.</li>
+              <li><strong>PHP / SQL</strong> : le back-end et MySQL via PHPMyAdmin.</li>
+              <li><strong>Git</strong> : versionner et collaborer sur vos projets.</li>
               <li><strong>Python</strong> : les fondamentaux de la programmation et ses applications.</li>
               <li><strong>WordPress</strong> : créer, personnaliser et gérer un site web.</li>
             </ul>
@@ -122,9 +175,17 @@
             </ul>
           </div>
           <div class="training-group">
-            <h4><i class="fa-brands fa-python" aria-hidden="true"></i> Formation Python</h4>
+            <h4><i class="fa-solid fa-shop" aria-hidden="true"></i> Formation PrestaShop 9</h4>
+            <ul class="check-list">
+              <li><strong>Boutique en ligne</strong> : créer et personnaliser votre e-commerce.</li>
+              <li><strong>Migration</strong> : faire évoluer un site PrestaShop existant.</li>
+            </ul>
+          </div>
+          <div class="training-group">
+            <h4><i class="fa-brands fa-python" aria-hidden="true"></i> Formation Python & Django</h4>
             <ul class="check-list">
               <li><strong>Programmation Python</strong> : les bases et leurs applications concrètes.</li>
+              <li><strong>Django</strong> : développer des applications web structurées.</li>
               <li><strong>Projets pratiques</strong> : mettre vos compétences en œuvre immédiatement.</li>
             </ul>
           </div>
