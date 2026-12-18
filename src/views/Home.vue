@@ -81,23 +81,23 @@
       <router-link to="/portfolio" class="work-card reveal delay-1">
         <div class="work-media">
           <span class="work-chip">WordPress</span>
-          <img src="/allonavette.jpg" alt="Capture d'écran du site Allonavette" loading="lazy" />
+          <img src="/conceptys.jpg" alt="Capture d'écran du site Conceptys" loading="lazy" />
         </div>
         <div class="work-body">
-          <h3>Allonavette</h3>
-          <p>Service de navette et de VTC — site vitrine conçu pour la réservation et la visibilité.</p>
+          <h3>Conceptys</h3>
+          <p>Solutions médicales pour les séniors — une interface claire et accessible.</p>
           <span class="work-link">Voir le portfolio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
         </div>
       </router-link>
 
       <router-link to="/portfolio" class="work-card reveal delay-2">
         <div class="work-media">
-          <span class="work-chip">WordPress</span>
-          <img src="/conceptys.jpg" alt="Capture d'écran du site Conceptys" loading="lazy" />
+          <span class="work-chip">PrestaShop</span>
+          <img src="/mayette.jpg" alt="Capture d'écran du site Mayette" loading="lazy" />
         </div>
         <div class="work-body">
-          <h3>Conceptys</h3>
-          <p>Solutions médicales pour les séniors — une interface claire et accessible.</p>
+          <h3>Mayette</h3>
+          <p>Boutique en ligne — une solution e-commerce sur mesure.</p>
           <span class="work-link">Voir le portfolio <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
         </div>
       </router-link>
