@@ -120,6 +120,15 @@ const categories = [
         tag: 'WordPress',
         link: 'https://airfitec.fr/',
         cta: 'Voir le site'
+      },
+      {
+        title: 'Mayette',
+        description: 'Boutique en ligne.',
+        image: '/mayette.jpg',
+        alt: "Capture d'écran du site Mayette",
+        tag: 'PrestaShop',
+        link: 'https://mayette.fr',
+        cta: 'Voir le site'
       }
     ]
   },
