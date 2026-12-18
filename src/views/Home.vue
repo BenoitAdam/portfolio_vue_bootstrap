@@ -19,7 +19,6 @@
           <router-link to="/contact" class="btn-outline">Me contacter</router-link>
         </div>
         <div class="hero-stats">
-          <div><strong>5+</strong><span>Projets web livrés</span></div>
           <div><strong>10+</strong><span>Technologies maîtrisées</span></div>
           <div><strong>100%</strong><span>Accompagnement sur mesure</span></div>
         </div>
@@ -81,7 +80,7 @@
     <div class="work-grid">
       <router-link to="/portfolio" class="work-card reveal delay-1">
         <div class="work-media">
-          <span class="work-chip">WordPress · Gutenberg</span>
+          <span class="work-chip">WordPress</span>
           <img src="/allonavette.jpg" alt="Capture d'écran du site Allonavette" loading="lazy" />
         </div>
         <div class="work-body">
@@ -93,7 +92,7 @@
 
       <router-link to="/portfolio" class="work-card reveal delay-2">
         <div class="work-media">
-          <span class="work-chip">WordPress · Elementor</span>
+          <span class="work-chip">WordPress</span>
           <img src="/conceptys.jpg" alt="Capture d'écran du site Conceptys" loading="lazy" />
         </div>
         <div class="work-body">
